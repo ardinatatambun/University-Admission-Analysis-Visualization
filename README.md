@@ -22,8 +22,8 @@ The original admission dataset contained structural and data-quality issues, inc
 ├── Dashboard University Admission Program.twb
 ├── Data Visualization.ipynb
 ├── Dataset Comparison Visualization.ipynb
-├── DePaul_Data+-+DePaul_Data(8).csv
-├── DePaul_cleaned_data(1).csv
+├── DePaul_Data+-+DePaul_Data.csv
+├── DePaul_cleaned_data.csv
 ├── University Analysis Presentation.pdf
 ├── University End to End Data Analysis.ipynb
 └── README.md
