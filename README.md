@@ -126,7 +126,7 @@ The Tableau workbook includes:
 
 Open `Dashboard University Admission Program.twb` with **Tableau Desktop** or **Tableau Public**.
 
-> The workbook is a `.twb` file, so it stores workbook definitions rather than packaging every dependency. If Tableau cannot locate the original local data connection, reconnect the workbook to `DePaul_cleaned_data(1).csv` through **Data → Replace Data Source** or **Edit Connection**.
+[Tableau Public Link](https://public.tableau.com/app/profile/ardinata.tambun/viz/DashboardVisualizationUniversityAdmissionProgram/DePaulUniversityAdmissionDashboard)
 
 ## Getting Started
 
